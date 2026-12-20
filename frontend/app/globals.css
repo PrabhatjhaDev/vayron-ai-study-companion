@@ -1,0 +1,6 @@
+﻿* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #f8fafc; color: #0f172a; }
+a { color: inherit; text-decoration: none; }
+.tabbtn { padding: 6px 10px; border-radius: 6px; border: 1px solid transparent; color: #475569; cursor: pointer; background: transparent; font-size: 14px; }
+.tabbtn:hover { background: #f1f5f9; }
+.tabbtn.active-tab { background: #ccfbf1; border-color: #14b8a6; color: #0f766e; font-weight: 600; }
